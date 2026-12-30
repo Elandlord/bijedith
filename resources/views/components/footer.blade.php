@@ -1,10 +1,10 @@
+@inject('texts', 'App\SiteTexts')
 <footer class="mt-16 border-t border-brand-100 bg-brand-50">
     <div class="mx-auto grid w-full max-w-6xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-3 lg:px-8">
         <div>
             <a class="text-2xl font-display font-semibold text-bijedith-black" href="{{ route('home') }}">Bij Edith</a>
             <p class="mt-4 text-base text-gray-700">
-                Bij Edith is een pedicurepraktijk in Lichtenvoorde voor allround pedicurebehandelingen,
-                gespecialiseerde voetzorg en ontspannende spa-arrangementen.
+                {{ $texts->get('footer_description') }}
             </p>
             <p class="mt-3 text-base text-gray-700">Pastoor Sandersstraat 28, 7131 BV Lichtenvoorde</p>
             @if (config('contact.phone'))

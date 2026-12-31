@@ -9,7 +9,10 @@
     <section class="px-4 pb-16 sm:px-6 lg:px-8">
         <div class="mx-auto w-full max-w-6xl">
             <div class="mb-6 flex flex-wrap items-center justify-between gap-3">
-                <a class="brand-btn" href="{{ route('admin.treatments.create') }}">Nieuwe behandeling</a>
+                <div class="flex flex-wrap gap-3">
+                    <a class="brand-btn" href="{{ route('admin.treatments.create') }}">Nieuwe behandeling</a>
+                    <a class="brand-btn-outline" href="{{ route('admin.texts.edit') }}">Teksten bewerken</a>
+                </div>
 
                 <form method="POST" action="{{ route('logout') }}">
                     @csrf

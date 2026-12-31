@@ -1,9 +1,10 @@
 @extends('master')
+@inject('texts', 'App\SiteTexts')
 @section('content')
     @include('components.page-header', [
         'kicker' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.9C15.5 4.9 17 3.5 17 3.5s1.5 2.5-.8 6.3A7 7 0 0 1 11 20z"/><path d="M11 13V7.5"/><path d="M11 20v-6"/></svg> Ontspanning',
         'title' => 'Spa-arrangementen',
-        'subtitle' => 'Leuk om te geven, geweldig om te krijgen. Welke spa-behandeling je ook kiest, je loopt ontspannen de deur uit.',
+        'subtitle' => $texts->get('spa_intro'),
     ])
 
     <section class="px-4 pb-16 sm:px-6 lg:px-8">

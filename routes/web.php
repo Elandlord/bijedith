@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Admin\SiteTextController;
 use App\Http\Controllers\Admin\TreatmentController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\HomeController;
@@ -53,4 +54,6 @@ Route::post('/logout', [LoginController::class, 'destroy'])->middleware('auth')-
 
 Route::prefix('admin')->name('admin.')->middleware('auth')->group(function () {
     Route::resource('treatments', TreatmentController::class)->except(['show']);
+    Route::get('texts', [SiteTextController::class, 'edit'])->name('texts.edit');
+    Route::put('texts', [SiteTextController::class, 'update'])->name('texts.update');
 });
